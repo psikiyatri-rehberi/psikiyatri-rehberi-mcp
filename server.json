@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.psikiyatri-rehberi/psikiyatri-rehberi-mcp",
+  "title": "Psikiyatri Rehberi – Online Therapy & Specialist Directory (TR)",
+  "description": "Turkish online therapy, psychologist & psychiatrist directory, ICD-10 F codes and glossary.",
+  "websiteUrl": "https://psikiyatrirehberi.com.tr",
+  "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://psikiyatrirehberi.com.tr/site-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/psikiyatri-rehberi/psikiyatri-rehberi-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "psikiyatri-rehberi-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

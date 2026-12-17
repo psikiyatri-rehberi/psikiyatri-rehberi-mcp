@@ -1,0 +1,63 @@
+{
+  "name": "psikiyatri-rehberi-mcp",
+  "mcpName": "io.github.psikiyatri-rehberi/psikiyatri-rehberi-mcp",
+  "version": "1.0.0",
+  "description": "Official MCP server for Psikiyatri Rehberi (psikiyatrirehberi.com.tr) — Türkiye online therapy, psychologist & psychiatrist appointment directory, ICD-10 F mental health codes, glossary and self-assessment index.",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "psikiyatri-rehberi-mcp": "./bin/psikiyatri-rehberi-mcp.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "data/",
+    "server.json",
+    "smithery.yaml",
+    "glama.json",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "CITATION.cff"
+  ],
+  "scripts": {
+    "start": "node ./bin/psikiyatri-rehberi-mcp.js",
+    "test": "node ./test/mcp-test.js"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "psikiyatri-rehberi",
+    "online-terapi",
+    "psikolog",
+    "psikiyatrist",
+    "ruh-sagligi",
+    "psikolojik-testler",
+    "icd-10",
+    "online-therapy",
+    "psychologist",
+    "psychiatrist",
+    "mental-health",
+    "turkiye",
+    "turkey"
+  ],
+  "homepage": "https://psikiyatrirehberi.com.tr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/psikiyatri-rehberi/psikiyatri-rehberi-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/psikiyatri-rehberi/psikiyatri-rehberi-mcp/issues"
+  },
+  "license": "MIT",
+  "author": "Psikiyatri Rehberi (https://psikiyatrirehberi.com.tr)"
+}

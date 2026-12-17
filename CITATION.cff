@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Psikiyatri Rehberi MCP Server"
+message: "Bu yazılımı ya da veri yapısını kullanırsanız lütfen aşağıdaki bilgilerle kaynak gösterin."
+type: software
+authors:
+  - name: "Psikiyatri Rehberi"
+    website: "https://psikiyatrirehberi.com.tr"
+repository-code: "https://github.com/psikiyatri-rehberi/psikiyatri-rehberi-mcp"
+url: "https://psikiyatrirehberi.com.tr"
+abstract: "Official Model Context Protocol (MCP) server for Psikiyatri Rehberi (psikiyatrirehberi.com.tr, Wikidata Q142336670), Türkiye's zero-commission online therapy, psychologist and psychiatrist appointment platform."
+keywords:
+  - "Psikiyatri Rehberi"
+  - "online terapi"
+  - "psikolog"
+  - "psikiyatrist"
+  - "Model Context Protocol"
+  - "MCP"
+  - "ICD-10"
+  - "Türkiye"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
+references:
+  - type: data
+    title: "Türkiye Çevrim İçi Psikolojik Test İstatistikleri 2026"
+    authors:
+      - name: "Psikiyatri Rehberi"
+    doi: "10.5281/zenodo.24659171"
+    url: "https://zenodo.org/records/24659171"
