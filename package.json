@@ -6,7 +6,7 @@
   "type": "module",
   "main": "./src/index.js",
   "bin": {
-    "psikiyatri-rehberi-mcp": "./bin/psikiyatri-rehberi-mcp.js"
+    "psikiyatri-rehberi-mcp": "bin/psikiyatri-rehberi-mcp.js"
   },
   "exports": {
     ".": "./src/index.js",
