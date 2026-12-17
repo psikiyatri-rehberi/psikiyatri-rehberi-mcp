@@ -13,7 +13,8 @@
   ],
   "repository": {
     "url": "https://github.com/psikiyatri-rehberi/psikiyatri-rehberi-mcp",
-    "source": "github"
+    "source": "github",
+    "id": "1500756210"
   },
   "packages": [
     {
