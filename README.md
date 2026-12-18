@@ -1,4 +1,5 @@
-<a href="https://www.claudeai.directory/launches/psikiyatri-rehberi-mcp" target="_blank" rel="noopener"><img src="https://www.claudeai.directory/badge/psikiyatri-rehberi-mcp" alt="psikiyatri-rehberi-mcp - Listed on Claude AI Directory" width="220" height="54" /></a>
+<a href="https://claudeai.directory" target="_blank" rel="noopener"><img src="https://claudeai.directory" alt="psikiyatri-rehberi-mcp - Listed on Claude AI Directory" width="220" height="54" /></a>
+
 
 # Psikiyatri Rehberi MCP Sunucusu
 
