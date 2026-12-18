@@ -1,3 +1,5 @@
+<a href="https://claudeai.directory" target="_blank" rel="noopener"><img src="https://claudeai.directory" alt="psikiyatri-rehberi-mcp - Listed on Claude AI Directory" width="220" height="54" /></a>
+
 # Psikiyatri Rehberi MCP Sunucusu
 
 **Psikiyatri Rehberi** ([psikiyatrirehberi.com.tr](https://psikiyatrirehberi.com.tr) · Wikidata [Q142336670](https://www.wikidata.org/wiki/Q142336670)) için resmî **Model Context Protocol (MCP)** sunucusu.
