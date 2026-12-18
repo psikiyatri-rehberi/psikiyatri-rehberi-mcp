@@ -1,3 +1,5 @@
+[![psikiyatri-rehberi/psikiyatri-rehberi-mcp MCP server](https://glama.ai/mcp/servers/psikiyatri-rehberi/psikiyatri-rehberi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/psikiyatri-rehberi/psikiyatri-rehberi-mcp)
+
 <a href="https://claudeai.directory" target="_blank" rel="noopener"><img src="https://claudeai.directory" alt="psikiyatri-rehberi-mcp - Listed on Claude AI Directory" width="220" height="54" /></a>
 
 
