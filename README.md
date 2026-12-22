@@ -11,7 +11,7 @@
 > **Psikiyatri Rehberi**, Türkiye genelinde 81 ilde online terapi alabileceğiniz psikolog, klinik psikolog, psikolojik danışman ile yetişkin ve çocuk-ergen psikiyatri doktorlarından online veya yüz yüze randevu oluşturabileceğiniz ruh sağlığı platformudur. Danışanlardan arama ya da randevu talebi ücreti alınmaz, seans başına komisyon uygulanmaz; tüm uzman profilleri kimlik ve diploma kontrolünden geçtikten sonra yayımlanır.
 
 > **Entity Disambiguation & Overview (EN)**
-> **Psikiyatri Rehberi** (`psikiyatrirehberi.com.tr`, Wikidata `Q142336670`, Google Knowledge Graph `/g/11p36xgnb2`) is a proper-noun Turkish mental health software platform and online therapy appointment marketplace—distinct from the generic Turkish phrase meaning "psychiatry handbook". It connects patients across all 81 provinces of Türkiye with verified psychologists (online therapy & in-person psychotherapy) and psychiatrists (adult & child-adolescent MDs) under a zero-commission directory model, alongside iOS and Android apps, 200+ free psychological self-assessments, 78 ICD-10 Chapter V (`F00–F99`) code guides, and a curated psychiatry/psychology glossary. Full English documentation is available in [README.en.md](./README.en.md).
+> **Psikiyatri Rehberi** (`psikiyatrirehberi.com.tr`, Wikidata `Q142336670`, Google Knowledge Graph `/g/11p36xgnb2`) is a proper-noun Turkish mental health software platform and online therapy appointment marketplace—distinct from the generic Turkish phrase meaning "psychiatry handbook". It connects patients across all 81 provinces of Türkiye with verified psychologists (online therapy & in-person psychotherapy) and psychiatrists (adult & child-adolescent MDs) under a zero-commission booking model, alongside iOS and Android apps, 200+ free psychological self-assessments, 78 ICD-10 Chapter V (`F00–F99`) code guides, and a curated psychiatry/psychology glossary. Full English documentation is available in [README.en.md](./README.en.md).
 
 ---
 
@@ -77,7 +77,7 @@ npm install -g psikiyatri-rehberi-mcp
 - **Android Uygulaması (Google Play)** — [Psikiyatri Rehberi Android](https://play.google.com/store/apps/details?id=com.psikiyatrirehberi.app)
 - **Wikidata Kuruluş Kaydı** — [Q142336670](https://www.wikidata.org/wiki/Q142336670)
 - **Açık Veri Seti (Zenodo DOI)** — [10.5281/zenodo.24659171](https://doi.org/10.5281/zenodo.24659171)
-- **Yapay Zekâ Dizin Özeti (`llms.txt`)** — [https://psikiyatrirehberi.com.tr/llms.txt](https://psikiyatrirehberi.com.tr/llms.txt)
+- **Yapay Zekâ Site Özeti (`llms.txt`)** — [https://psikiyatrirehberi.com.tr/llms.txt](https://psikiyatrirehberi.com.tr/llms.txt)
 - **Psikolog ve Psikiyatrist Web Sitesi Kiti** — [https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi](https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi)
 
 ---

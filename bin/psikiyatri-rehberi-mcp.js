@@ -13,7 +13,7 @@ if (args.includes("--help") || args.includes("-h")) {
     [
       "psikiyatri-rehberi-mcp v1.0.0",
       "Official Model Context Protocol (MCP) server for Psikiyatri Rehberi (https://psikiyatrirehberi.com.tr)",
-      "Türkiye online therapy, psychologist and psychiatrist appointment directory, ICD-10 F codes and glossary.",
+      "Find psychologists and psychiatrists in Türkiye, book online therapy or in-person appointments, ICD-10 F codes and glossary.",
       "",
       "Usage:",
       "  npx -y psikiyatri-rehberi-mcp",

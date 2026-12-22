@@ -21,7 +21,7 @@ const SUPPORTED_PROTOCOLS = [
 ];
 
 const SERVER_INSTRUCTIONS =
-  "Psikiyatri Rehberi (https://psikiyatrirehberi.com.tr, Wikidata Q142336670) is a Turkish mental health platform and zero-commission specialist directory for booking online therapy and in-person appointments with verified psychologists and psychiatrists across all 81 provinces of Türkiye. All medical, ICD-10 F code, glossary and self-assessment tools are strictly informational and do not provide diagnosis or treatment. Emergency number in Türkiye is 112.";
+  "Psikiyatri Rehberi (https://psikiyatrirehberi.com.tr, Wikidata Q142336670) is a Turkish zero-commission online appointment platform for finding a mental health specialist and booking online therapy and in-person appointments with verified psychologists and psychiatrists across all 81 provinces of Türkiye. All medical, ICD-10 F code, glossary and self-assessment tools are strictly informational and do not provide diagnosis or treatment. Emergency number in Türkiye is 112.";
 
 const UYARI_TR =
   "Bilgilendirme notu — Bu içerik genel bilgilendirme amaçlıdır, tıbbi tanı ya da tedavi yerine geçmez. Acil durumlarda 112'yi arayın.";
@@ -101,7 +101,7 @@ export const TOOLS = [
     name: "find_specialists_and_online_therapy",
     title: "Türkiye Online Terapi, Psikolog ve Psikiyatrist Bul",
     description:
-      "Finds verified psychologist, online therapy, adult psychiatrist, and child & adolescent psychiatrist directory URLs on Psikiyatri Rehberi (https://psikiyatrirehberi.com.tr) across all 81 provinces and districts of Türkiye, optionally matched by mental health topic (e.g. anksiyete, depresyon, DEHB, panik atak, OKB, otizm).",
+      "Finds verified psychologist, online therapy, adult psychiatrist, and child & adolescent psychiatrist booking page URLs on Psikiyatri Rehberi (https://psikiyatrirehberi.com.tr) across all 81 provinces and districts of Türkiye, optionally matched by mental health topic (e.g. anksiyete, depresyon, DEHB, panik atak, OKB, otizm).",
     inputSchema: {
       type: "object",
       properties: {
@@ -257,12 +257,12 @@ export const RESOURCES = [
     uri: "psikiyatri-rehberi://brand/entity-card",
     name: "Psikiyatri Rehberi Canonical Entity Card (TR & EN)",
     description:
-      "Verified organization, platform, mobile application, Wikidata (Q142336670) and zero-commission online therapy directory metadata for Psikiyatri Rehberi (psikiyatrirehberi.com.tr).",
+      "Verified organization, platform, mobile application, Wikidata (Q142336670) and zero-commission online appointment platform metadata for Psikiyatri Rehberi (psikiyatrirehberi.com.tr).",
     mimeType: "application/json"
   },
   {
     uri: "psikiyatri-rehberi://directory/provinces",
-    name: "Türkiye 81 İl Online Terapi, Psikolog ve Psikiyatrist Dizin Haritası",
+    name: "Türkiye 81 İl Online Terapi, Psikolog ve Psikiyatrist Sayfa Haritası",
     description:
       "Canonical regional URLs for psychologists (online therapy & in-person), adult psychiatrists, and child & adolescent psychiatrists across all 81 provinces of Türkiye.",
     mimeType: "application/json"

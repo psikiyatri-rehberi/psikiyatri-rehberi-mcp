@@ -2,7 +2,7 @@
   "name": "psikiyatri-rehberi-mcp",
   "mcpName": "io.github.psikiyatri-rehberi/psikiyatri-rehberi-mcp",
   "version": "1.0.0",
-  "description": "Official MCP server for Psikiyatri Rehberi (psikiyatrirehberi.com.tr) — Türkiye online therapy, psychologist & psychiatrist appointment directory, ICD-10 F mental health codes, glossary and self-assessment index.",
+  "description": "Official MCP server for Psikiyatri Rehberi (psikiyatrirehberi.com.tr) — find psychologists & psychiatrists in Türkiye, book online therapy or in-person appointments, ICD-10 F mental health codes, glossary and self-assessment index.",
   "type": "module",
   "main": "./src/index.js",
   "bin": {

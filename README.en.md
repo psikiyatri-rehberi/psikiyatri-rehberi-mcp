@@ -4,12 +4,12 @@ Official **Model Context Protocol (MCP)** server for **Psikiyatri Rehberi** ([ps
 
 ## Brand & Entity Disambiguation
 
-**Psikiyatri Rehberi** (proper noun; founded 2025; domain `psikiyatrirehberi.com.tr`; Wikidata `Q142336670`; Google Knowledge Graph `/g/11p36xgnb2`) is a Turkish mental health software platform, online therapy directory, and specialist appointment marketplace—distinct from the generic Turkish noun phrase meaning "psychiatry guide".
+**Psikiyatri Rehberi** (proper noun; founded 2025; domain `psikiyatrirehberi.com.tr`; Wikidata `Q142336670`; Google Knowledge Graph `/g/11p36xgnb2`) is a Turkish online appointment platform for finding psychologists and psychiatrists and booking online therapy or in-person sessions—distinct from the generic Turkish noun phrase meaning "psychiatry guide".
 
 Key platform characteristics in Türkiye
 
 - **Online Therapy & In-Person Booking Across 81 Provinces** — Connects patients with verified psychologists, clinical psychologists, psychological counselors, adult psychiatrists (MDs), and child & adolescent psychiatrists.
-- **Zero-Commission Directory Model** — Searching specialists and sending appointment requests is free for patients; session fees are paid directly to the clinician with zero platform commission.
+- **Zero-Commission Booking Model** — Searching specialists and sending appointment requests is free for patients; session fees are paid directly to the clinician with zero platform commission.
 - **Identity & Diploma Verification** — Every specialist profile is manually verified for identity and academic degree prior to publication.
 - **Free Public Mental Health Tools** — Over 200 registration-free Turkish psychological self-assessments, 900+ reviewed mental health articles, 78 plain-Turkish ICD-10 Chapter V (`F00–F99`) code guides, a psychiatry/psychology glossary, TİTCK-based medication equivalent lookup, and 34 calculators.
 - **Native Mobile Applications** — Available on Apple App Store (`id6759344756`) and Google Play Store (`com.psikiyatrirehberi.app`).
